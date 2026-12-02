@@ -16,3 +16,4 @@ Aplikasi Android berbasis **Kotlin** yang terintegrasi dengan portal informasi/l
 ## Cara Menjalankan Proyek
 1. Clone repository ini ke komputer lokal:
    ```bash
+   https://github.com/Zyy0975/BKK-SMKN-6.git
